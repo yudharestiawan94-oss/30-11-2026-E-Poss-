@@ -1,0 +1,24 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# File sementara
+~$*
+.~lock.*#
+
+# Backup lokal & kredensial
+*.bak
+*.tmp
+.env
+.env.*
+.clasp.json
+.clasprc.json
+secrets.*
+config.local.*
+
+# Data asli toko
+database/*_DATA_ASLI*.xlsx
+database/*_backup*.xlsx
